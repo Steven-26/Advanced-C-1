@@ -44,3 +44,10 @@ static int Compare<T>(T a, T b) where T : IComparable<T>
     return a.CompareTo(b);
 }
 #endregion
+#region Q11
+// The base class constraint requires T to be the specified base class or inherit from it.
+static string GetMessage<T>(T value) where T : Exception
+{
+    return value.Message;
+}
+#endregion
