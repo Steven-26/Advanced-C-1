@@ -70,3 +70,6 @@ static T CreateInstance<T>() where T : class, new()
 #region Q17
 // Covariance uses out for output types while contravariance uses in for input types.
 #endregion
+#region Q18
+// Each closed generic type has its own copy of static members.
+#endregion
