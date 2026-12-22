@@ -61,3 +61,6 @@ static T CreateInstance<T>() where T : class, new()
 #region Q13
 // The default keyword returns the default value of a given type.
 #endregion
+#region Q15
+// Covariance uses the out keyword to allow a derived type to be used as its base type in generic interfaces and delegates.
+#endregion
