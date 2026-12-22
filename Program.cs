@@ -1,10 +1,3 @@
-﻿namespace Advanced_C__1
-{
-    internal class Program
-    {
-        static void Main(string[] args)
-        {
-            Console.WriteLine("Hello, World!");
-        }
-    }
-}
+﻿#region Q1
+// A generic class works with different data types and helps reuse code with type safety.
+#endregion
