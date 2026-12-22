@@ -64,3 +64,6 @@ static T CreateInstance<T>() where T : class, new()
 #region Q15
 // Covariance uses the out keyword to allow a derived type to be used as its base type in generic interfaces and delegates.
 #endregion
+#region Q16
+// Contravariance uses the in keyword to allow a base type to be used in place of a derived type in generic interfaces and delegates.
+#endregion
