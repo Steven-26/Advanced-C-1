@@ -37,3 +37,10 @@ static T CreateObject<T>() where T : new()
     return new T();
 }
 #endregion
+#region Q10
+// The interface constraint requires T to implement a specific interface.
+static int Compare<T>(T a, T b) where T : IComparable<T>
+{
+    return a.CompareTo(b);
+}
+#endregion
