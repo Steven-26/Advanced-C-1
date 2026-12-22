@@ -73,3 +73,45 @@ static T CreateInstance<T>() where T : class, new()
 #region Q18
 // Each closed generic type has its own copy of static members.
 #endregion
+#region Testing
+int a = 10, b = 20;
+Swap(ref a, ref b);
+Console.WriteLine($"{a}, {b}");
+
+Console.WriteLine(FindMax(10, 20));
+Console.WriteLine(GetValue(100));
+Console.WriteLine(GetReference("Hello"));
+Console.WriteLine(CreateObject<int>());
+Console.WriteLine(Compare(10, 20));
+Console.WriteLine(GetMessage(new Exception("Test")));
+Console.WriteLine(CreateInstance<object>());
+#endregion
+#region Testing Classes
+var container = new Advanced_C__1.Container<int>();
+container.Add(50);
+Console.WriteLine(container.Get());
+
+var pair = new Advanced_C__1.Pair<int, string>(1, "Ahmed");
+Console.WriteLine($"{pair.Key}, {pair.Value}");
+
+var list = new Advanced_C__1.SafeList<int>();
+list.Add(100);
+Console.WriteLine(list.Get(0));
+Console.WriteLine(list.Get(5));
+
+var intContainer = new Advanced_C__1.IntContainer();
+intContainer.Add(200);
+Console.WriteLine(intContainer.Get());
+
+var cache = new Advanced_C__1.Cache<int, string>();
+cache.Add(1, "Hello", 2);
+Console.WriteLine(cache.Get(1));
+Console.WriteLine(cache.Contains(1));
+
+Thread.Sleep(2500);
+Console.WriteLine(cache.Contains(1));
+
+cache.Add(2, "Test", 10);
+cache.Remove(2);
+Console.WriteLine(cache.Contains(2));
+#endregion
