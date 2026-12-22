@@ -30,3 +30,10 @@ static T GetReference<T>(T value) where T : class
     return value;
 }
 #endregion
+#region Q9
+// The new() constraint requires a public parameterless constructor.
+static T CreateObject<T>() where T : new()
+{
+    return new T();
+}
+#endregion
