@@ -58,3 +58,6 @@ static T CreateInstance<T>() where T : class, new()
     return new T();
 }
 #endregion
+#region Q13
+// The default keyword returns the default value of a given type.
+#endregion
