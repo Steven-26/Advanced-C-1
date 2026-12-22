@@ -23,3 +23,10 @@ static T GetValue<T>(T value) where T : struct
     return value;
 }
 #endregion
+#region Q8
+// The class constraint allows only reference types.
+static T GetReference<T>(T value) where T : class
+{
+    return value;
+}
+#endregion
