@@ -51,3 +51,10 @@ static string GetMessage<T>(T value) where T : Exception
     return value.Message;
 }
 #endregion
+#region Q12
+// Multiple constraints allow T to have more than one restriction.
+static T CreateInstance<T>() where T : class, new()
+{
+    return new T();
+}
+#endregion
